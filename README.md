@@ -2,6 +2,8 @@
 
 Dashboard de análise de vendas em Power BI, para uma rede de lojas. Dados fictícios para fins didáticos.
 
+![Print do painel comercial em Power BI](dashboard-power-bi-print.png)
+
 ## O que o dashboard mostra
 
 - Filtros por Ano (padrão: 2025) e por Região
@@ -34,5 +36,3 @@ Dashboard de análise de vendas em Power BI, para uma rede de lojas. Dados fict�
 1. Modelagem: organizar lojas e calendário para filtrar as vendas por ano e região.
 2. Medidas em DAX: calcular os indicadores usados nos cartões, na evolução, na meta, nas categorias e no ranking.
 3. Visualização: apresentar os números de forma clara, para apoiar decisões comerciais.
-
----
